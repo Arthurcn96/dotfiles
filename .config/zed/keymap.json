@@ -1,0 +1,44 @@
+// Zed keymap
+//
+// For information on binding keys, see the Zed
+// documentation: https://zed.dev/docs/key-bindings
+//
+// To see the default key bindings run `zed: open default keymap`
+// from the command palette.
+[
+  {
+    "context": "Workspace",
+    "bindings": {
+      "ctrl-r": ["task::Spawn", { "task_name": "r/python" }],
+    },
+  },
+  {
+    "context": "Workspace",
+    "bindings": {
+      "alt-r": ["task::Spawn", { "task_name": "r/django" }],
+    },
+  },
+  {
+    "context": "Editor && vim_mode == insert",
+    "bindings": {
+      // "j k": "vim::NormalBefore"
+    },
+  },
+  {
+    "context": "Editor",
+    "bindings": {
+      "ctrl-alt-up": "editor::DuplicateLineUp",
+    },
+  },
+  {
+    "context": "Editor",
+    "bindings": {
+      "ctrl-alt-down": "editor::DuplicateLineDown",
+    },
+  },
+  {
+    "bindings": {
+      "ctrl-q": null,
+    },
+  },
+]

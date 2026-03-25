@@ -1,0 +1,18 @@
+// Project tasks configuration. See https://zed.dev/docs/tasks for documentation.
+//
+// Example:
+[
+  {
+    "label": "r/python",
+    "command": "uv run",
+    "args": ["$ZED_FILE"],
+    "use_new_terminal": false,
+    "allow_concurrent_runs": true,
+  },
+  {
+    "label": "r/django",
+    "command": "python manage.py runserver",
+    "use_new_terminal": false,
+    "allow_concurrent_runs": true,
+  },
+]

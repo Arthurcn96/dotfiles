@@ -1,0 +1,73 @@
+// Zed settings
+//
+// For information on how to configure Zed, see the Zed
+// documentation: https://zed.dev/docs/configuring-zed
+//
+// To see all of Zed's default settings without changing your
+// custom settings, run `zed: open default settings` from the
+// command palette (cmd-shift-p / ctrl-shift-p)
+{
+  "agent_servers": {
+    "gemini": {
+      "type": "registry"
+    }
+  },
+  "buffer_font_family": "Mononoki Nerd Font",
+  "format_on_save": "off",
+  "lsp_document_colors": "inlay",
+  "inlay_hints": {
+    "show_type_hints": true,
+    "show_value_hints": true,
+    "show_other_hints": true,
+    "show_background": true,
+    "enabled": true
+  },
+  "edit_predictions": {
+    "mode": "subtle",
+    "ollama": {
+      "model": "qwen3:4b"
+    },
+    "provider": "zed"
+  },
+  "agent": {
+    "profiles": {
+      "": {
+        "name": "",
+        "tools": {},
+        "enable_all_context_servers": false,
+        "context_servers": {},
+        "default_model": {
+          "provider": "ollama",
+          "model": "qwen3:1.7b"
+        }
+      },
+      "português": {
+        "default_model": {
+          "provider": "ollama",
+          "model": "qwen3:1.7b"
+        },
+        "name": "Português",
+        "tools": {},
+        "enable_all_context_servers": false,
+        "context_servers": {}
+      }
+    },
+    "default_profile": "write",
+    "default_model": {
+      "provider": "ollama",
+      "model": "qwen3:1.7b",
+    },
+    "favorite_models": [],
+    "model_parameters": [],
+  },
+  "language_models": {
+    "openai_compatible": {},
+  },
+  "ui_font_size": 16,
+  "buffer_font_size": 15,
+  "theme": {
+    "mode": "system",
+    "light": "One Light",
+    "dark": "Tokyo Night Moon",
+  },
+}
