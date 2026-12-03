@@ -7,8 +7,23 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
+  "icon_theme": "Soft Charmed Icons",
+  "diff_view_style": "split",
+  "outline_panel": {
+    "dock": "left"
+  },
+  "collaboration_panel": {
+    "dock": "left"
+  },
+  "git_panel": {
+    "dock": "left"
+  },
+  "vim_mode": false,
   "agent_servers": {
     "gemini": {
+      "type": "registry"
+    },
+    "claude-acp": {
       "type": "registry"
     }
   },
@@ -27,9 +42,15 @@
     "ollama": {
       "model": "qwen3:4b"
     },
-    "provider": "zed"
+    "provider": "copilot"
   },
   "agent": {
+    "dock": "right",
+    "inline_assistant_model": {
+      "provider": "copilot_chat",
+      "model": "gpt-5-mini",
+      "enable_thinking": false
+    },
     "profiles": {
       "": {
         "name": "",
@@ -52,22 +73,57 @@
         "context_servers": {}
       }
     },
-    "default_profile": "write",
+    "default_profile": "ask",
     "default_model": {
       "provider": "ollama",
-      "model": "qwen3:1.7b",
+      "model": "qwen2.5-coder:1.5b",
     },
     "favorite_models": [],
     "model_parameters": [],
   },
   "language_models": {
+    "ollama": {
+      "api_url": "http://192.168.0.127:11434"
+    },
     "openai_compatible": {},
   },
   "ui_font_size": 16,
-  "buffer_font_size": 15,
+  "buffer_font_size": 12.0,
   "theme": {
-    "mode": "system",
+    "mode": "dark",
     "light": "One Light",
-    "dark": "Tokyo Night Moon",
+    "dark": "Tokyo Night Storm",
   },
+  "theme_overrides":{
+    "Tokyo Night Storm":{
+      "border.variant":"#15141c",
+      "border": "#15141c",
+      "title_bar.background": "#15141c",
+      "background": "#15141c",
+      "pane.focused_border": "#15141c",
+
+    },
+  },
+  "title_bar":{
+    "show_onboarding_banner": false,
+    "show_project_items": false,
+    "show_user_menu": false,
+  },
+  "toolbar":{
+    "quick_actions": false,
+  },
+  "project_panel": {
+  "dock":"right",
+  "default_width": 400,
+  "hide_root": true,
+  "auto_fold_dirs": false,
+  "starts_open": false,
+  "scrollbar": {
+    "show": "never",
+  },
+  },
+  "file_finder": {
+    "modal_max_width": "large",
+  },
+  "extend_comment_on_newline": false,
 }

@@ -26,7 +26,6 @@ alias	qq='exit'
 alias	lg='ls -l | grep'
 alias	ytdl='youtube-dl -f bestvideo+bestaudio'
 alias Pixel='emulator -noaudio -avd Pixel_5'
-alias zed="flatpak run dev.zed.Zed"
 
 #Settando um titulo no nome do coiso
 #kitty @ set-tab-title "Meu Título Fixo" 2>/dev/null || true

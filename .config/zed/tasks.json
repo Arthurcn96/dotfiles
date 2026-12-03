@@ -15,4 +15,10 @@
     "use_new_terminal": false,
     "allow_concurrent_runs": true,
   },
+  {
+    "label": "Django - run debug docker",
+    "command": "docker compose --file docker-compose.debug.yml up backend -d",
+    "use_new_terminal": false,
+    "allow_concurrent_runs": false,
+  },
 ]
